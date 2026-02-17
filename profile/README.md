@@ -1,7 +1,6 @@
 # DB Operator
 
-The DB Operator creates databases and make them available in the cluster via Custom Resources.
-
+This operator lets you manage databases in a Kubernetes native way, even if they are not deployed to Kubernetes
 
 ## How to get started?
 
