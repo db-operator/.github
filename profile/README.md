@@ -4,7 +4,7 @@ This operator lets you manage databases in a Kubernetes native way, even if they
 
 ## How to get started?
 
-You can find documentation here: <https://db-operator.github.io/documentation/>
+You can find documentation here: <https://db-operator.github.io/db-operator/>
 
 ## How to contribute?
 
